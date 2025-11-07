@@ -13,7 +13,7 @@ st.set_page_config(page_title="AI Travel Planner", page_icon="✈️", layout="w
 
 # [THAY ĐỔI] — vẫn giữ model và client Ollama
 MODEL = "gpt-oss:20b"
-client = Client(host="https://ktmsw-35-230-2-220.a.free.pinggy.link")
+client = Client(host="https://yqjnh-34-50-172-254.a.free.pinggy.link")
 
 # ───────────────────────────────────────────────
 # FIREBASE SETUP — giữ nguyên logic ban đầu
